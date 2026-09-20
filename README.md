@@ -1,8 +1,42 @@
-# Vocal Splitter — Local Chrome Extension
+<p align="center">
+  <img src="./docs/logo.png" width="320" alt="VocalSplitter logo" />
+</p>
+
+<h1 align="center">VocalSplitter</h1>
+
+<p align="center">
+  <b>Vocals Out, Music Stays.</b><br />
+  جداسازی وکال از هر آهنگ، کاملاً داخل مرورگر شما.
+</p>
+
+<p align="center">
+  Official codebase for VocalSplitter: Local Vocal Separation with HTDemucs in the Browser<br />
+  <b>Sajad Kazemi</b><br />
+  Built with ONNX Runtime Web · WebGPU + WASM fallback
+</p>
+
+<p align="center">
+  Search any song by how it sounds, not by what service you pay for.
+</p>
+
+<p align="center">
+  🟢 build passing | 🟣 demo local-install | 🟢 status live | 💬 telegram join | 🟠 license MIT
+</p>
+
+<p align="center">
+  <a href="#what-is-it">What is it</a> ·
+  <a href="./README-FA.md">Hear the difference</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#install-in-chrome">Install</a>
+</p>
 
 > 🇮🇷 راهنمای فارسی: [README-FA.md](./README-FA.md)
 
+## What is it
+
 Separate vocals from music **locally in the browser** with the HTDemucs model. No paid API, no subscription, no audio upload.
+
+## How it works
 
 - Input via popup, resampled to 44.1 kHz
 - Runs Demucs (`demucs-web`) with ONNX Runtime Web (WebGPU, fallback to WASM)

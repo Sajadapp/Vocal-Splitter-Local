@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/logo-v2.png" width="480" alt="VocalSplitter logo" />
+  <img src="./docs/logo-v2.png" width="720" alt="VocalSplitter logo" />
 </p>
 
 <h1 align="center">VocalSplitter</h1>
